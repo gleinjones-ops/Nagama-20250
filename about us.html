@@ -1,0 +1,444 @@
+v<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Nagama Agency</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Alex+Brush" rel="stylesheet">
+
+    <!-- Bootstrap CSS (Required for Navbar) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" hsref="css/aos.css">
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css">
+    <link rel="stylesheet" href="css/jquery.timepicker.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+	
+      /* Full Background Covering Everything */
+    .full-background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 80%;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        transition: background-image 1s ease-in-out;
+        z-index: -1; /* Keeps it behind content */
+    }
+    
+    /* Dark overlay for better readability */
+    .overlay {
+        position:inherit;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background:red;
+    }
+    .hero-content {
+                position: relative;
+                z-index: 2;
+                text-align: center;
+                color: white;
+                padding-top: 120px;
+            }
+            .hero-content h1 {
+                font-size: 1.5rem;
+                font-weight: normal;
+                color: white;
+            }
+            .hero-content h1 strong {
+                font-size: 2.5rem;
+                font-weight: bold;
+                color: red;
+            }
+            .hero-content p {
+                color: red;
+            }
+    /* Hero Section Content */
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        color: white;
+        padding: 100px 0;
+    }
+    
+    
+    .navbar .nav-link {
+      color: red !important;
+      text-decoration: solid;
+      text-size-adjust: 12px;
+    }
+    
+    
+.navbar .nav-link:hover {
+    color: #78d5ef !important; /* blue hover effect */
+}
+
+    
+    /* Extend the search section with transparent background */
+    .search-bar {
+        background: red;
+        padding: 15;
+        border-radius: 10px;
+        position: inherit;
+        z-index: 2;
+    }
+    .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            transition: transform 0.3s ease-in-out;
+        }
+      
+        .whatsapp-button img {
+            width: 50px;
+            height: 50px;
+            color: green;
+        }
+      
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+        }
+            .footer{
+          align-items: center;
+        }
+    </style>
+    </head>
+    <body>
+    
+        <!-- Navigation Bar -->
+         <!-- Navigation Bar -->
+	 <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <img src="images/nalogo2.jpg" 
+        class="img-fluid" 
+        alt="Nagama Logo"
+        style="width: 180px; height: 90px; object-fit: contain;">
+   
+        </div>
+        
+			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<div class="collapse navbar-collapse" id="navbarNav">
+				<ul class="navbar-nav ml-auto">
+					<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+					<li class="nav-item"><a class="nav-link" href="about us.html">About Us</a></li>
+
+					<!-- Property for Sale Dropdown -->
+					
+		  <li class="nav-item dropdown">
+			<a class="nav-link dropdown-toggle" id="saleDropdown" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+			  Properties for Sale
+			</a>
+			<div class="dropdown-menu">
+			  <a class="dropdown-item" href="apartment-sale.html">Apartments</a>
+			  <a class="dropdown-item" href="bungalow-sale.html">Bungalows</a>
+			  <a class="dropdown-item" href="commercial-sale.html">Commercial Properties</a>
+			  <a class="dropdown-item" href="studio-apartment.html">studio apartment for sale</a>
+			  <a class="dropdown-item" href="townhouse/villa.html">Townhouse/villa </a>
+			  
+			  
+			  
+			</div>
+		  </li>
+		  
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link dropdown-toggle" 
+               id="rentDropdown" data-toggle="dropdown" aria-haspopup="true" 
+               aria-expanded="false">
+               Properties to Let
+            </a>
+            <div class="dropdown-menu" aria-labelledby="rentDropdown">
+                <a class="dropdown-item font-weight-bold" href="properties-to-let.html">View All Properties to Let</a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item" href="studio-rent.html">Studio Apartments for Rent</a>
+                <a class="dropdown-item" href="office-space-rent.html">Office Space for Rent</a>
+                <a class="dropdown-item" href="townhouse/villa.html">Townhouse/Villa</a>
+                <a class="dropdown-item" href="studio-apartment.html">Studio Apartment for Rent</a>
+            </div>
+        </li>
+        
+		
+
+					<li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+
+					<li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+					<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+       
+
+
+      <!--end nav bar-->
+
+    
+
+  
+  
+  <section class="ftco-section">
+    <div class="container">
+        <div class="row d-md-flex">
+            <div class="col-md-6 ftco-animate img about-image" style="background-image: url(images/img27.jpg);">
+            </div>
+            <div class="col-md-6 ftco-animate p-md-5">
+                <div class="row">
+                    <div class="col-md-12 nav-link-wrap mb-5">
+                        <div class="nav ftco-animate nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                            <a class="nav-link active" id="v-pills-whatwedo-tab" data-toggle="pill" href="#v-pills-whatwedo" role="tab" aria-controls="v-pills-whatwedo" aria-selected="true">What We Do</a>
+                            <a class="nav-link" id="v-pills-mission-tab" data-toggle="pill" href="#v-pills-mission" role="tab" aria-controls="v-pills-mission" aria-selected="false">Our Mission</a>
+                            <a class="nav-link" id="v-pills-goal-tab" data-toggle="pill" href="#v-pills-goal" role="tab" aria-controls="v-pills-goal" aria-selected="false">Our Goal</a>
+                        </div>
+                    </div>
+                    <div class="col-md-12 d-flex align-items-center">
+                        <div class="tab-content ftco-animate" id="v-pills-tabContent">
+  
+                            <!-- What We Do -->
+                            <div class="tab-pane fade show active" id="v-pills-whatwedo" role="tabpanel" aria-labelledby="v-pills-whatwedo-tab">
+                                <div>
+                                    <h2 class="mb-4">Comprehensive Real Estate Solutions</h2>
+                                    <p>At Nagama Agency, we provide a full spectrum of real estate services, including luxury property sales, rentals, property management, and expert consulting. Our dedicated team ensures a seamless experience, whether you're buying, selling, or investing.</p>
+                                </div>
+                            </div>
+  
+                            <!-- Our Mission -->
+                            <div class="tab-pane fade" id="v-pills-mission" role="tabpanel" aria-labelledby="v-pills-mission-tab">
+                                <div>
+                                    <h2 class="mb-4">Delivering Excellence in Luxury Real Estate</h2>
+                                    <p>With over a decade of experience in high-end residential real estate, we provide white-glove service and tailored solutions to meet your unique needs. Our mission is to simplify real estate transactions and make them rewarding for our clients.</p>
+                                </div>
+                            </div>
+  
+                            <!-- Our Goal -->
+                            <div class="tab-pane fade" id="v-pills-goal" role="tabpanel" aria-labelledby="v-pills-goal-tab">
+                                <div>
+                                    <h2 class="mb-4">Your Trusted Real Estate Partner</h2>
+                                    <p>We are committed to making your real estate journey stress-free and successful. By leveraging deep market knowledge and a client-first approach, we ensure you find the perfect home or investment property with confidence.</p>
+                                </div>
+                            </div>
+  
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+  
+
+ 
+ 
+
+<section class="ftco-section bg-light">
+  <div class="container">
+      <div class="row justify-content-start mb-5 pb-3">
+          <div class="col-md-7 heading-section ftco-animate">
+              <span class="subheading">FAQs</span>
+              <h2 class="mb-4"><strong>Frequently</strong> Asked Questions</h2>
+          </div>
+      </div>
+      <div class="row">
+          <div class="col-md-12 ftco-animate">
+              <div id="accordion">
+                  <div class="row">
+                      <div class="col-md-6">
+                          <div class="card">
+                              <div class="card-header">
+                                  <a class="card-link" data-toggle="collapse" href="#menuone" aria-expanded="true" aria-controls="menuone">How do I list my property with Nagama Agency? <span class="collapsed"><i class="icon-plus-circle"></i></span><span class="expanded"><i class="icon-minus-circle"></i></span></a>
+                              </div>
+                              <div id="menuone" class="collapse show">
+                                  <div class="card-body">
+                                      <p>To list your property, contact our team via our website or visit our office. We will guide you through the listing process, property valuation, and marketing strategies to attract potential buyers or tenants.</p>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="card">
+                              <div class="card-header">
+                                  <a class="card-link" data-toggle="collapse" href="#menutwo" aria-expanded="false" aria-controls="menutwo">What types of properties do you handle? <span class="collapsed"><i class="icon-plus-circle"></i></span><span class="expanded"><i class="icon-minus-circle"></i></span></a>
+                              </div>
+                              <div id="menutwo" class="collapse">
+                                  <div class="card-body">
+                                      <p>We specialize in residential, commercial, and luxury properties, including apartments, townhouses, office spaces, and high-end real estate investments.</p>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="card">
+                              <div class="card-header">
+                                  <a class="card-link" data-toggle="collapse" href="#menu3" aria-expanded="false" aria-controls="menu3">Do you offer property management services? <span class="collapsed"><i class="icon-plus-circle"></i></span><span class="expanded"><i class="icon-minus-circle"></i></span></a>
+                              </div>
+                              <div id="menu3" class="collapse">
+                                  <div class="card-body">
+                                      <p>Yes, we provide comprehensive property management services, including tenant screening, rent collection, maintenance, and legal compliance to ensure your investment is well-maintained.</p>
+                                  </div>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card">
+                              <div class="card-header">
+                                  <a class="card-link" data-toggle="collapse" href="#menu4" aria-expanded="false" aria-controls="menu4">How can I schedule a property viewing? <span class="collapsed"><i class="icon-plus-circle"></i></span><span class="expanded"><i class="icon-minus-circle"></i></span></a>
+                              </div>
+                              <div id="menu4" class="collapse">
+                                  <div class="card-body">
+                                      <p>You can schedule a viewing by contacting us through our website, phone, or email. Our agents will arrange a convenient time for you to visit the property.</p>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="card">
+                              <div class="card-header">
+                                  <a class="card-link" data-toggle="collapse" href="#menu5" aria-expanded="false" aria-controls="menu5">Do you assist with mortgage financing? <span class="collapsed"><i class="icon-plus-circle"></i></span><span class="expanded"><i class="icon-minus-circle"></i></span></a>
+                              </div>
+                              <div id="menu5" class="collapse">
+                                  <div class="card-body">
+                                      <p>Yes, we connect clients with trusted financial institutions to secure mortgage financing and provide expert advice on loan options and eligibility.</p>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="card">
+                              <div class="card-header">
+                                  <a class="card-link" data-toggle="collapse" href="#menu6" aria-expanded="false" aria-controls="menu6">What fees are involved in buying or selling a property? <span class="collapsed"><i class="icon-plus-circle"></i></span><span class="expanded"><i class="icon-minus-circle"></i></span></a>
+                              </div>
+                              <div id="menu6" class="collapse">
+                                  <div class="card-body">
+                                      <p>Fees vary based on the type of property and transaction. These may include agency fees, legal fees, and government charges. Contact us for a detailed breakdown based on your specific needs.</p>
+                                  </div>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+</section>
+<!-- Footer Section -->
+<footer class="ftco-footer footer-section bg-danger text-white">
+  <div class="container text-center">
+    <div class="row justify-content-center mb-5">
+      
+      <!-- About Nagama Agency -->
+      <div class="col-md-4">
+        <div class="ftco-footer-widget mb-4">
+          <h2 class="ftco-heading-2"><a href="about.html" class="footer-link">About Us</a></h2>
+          <p>At <a href="index.html" class="footer-link">Nagama Agency</a>, we specialize in buying, selling, and renting premium properties in Kenya. Let us help you find your dream home with confidence and ease.</p>
+        </div>
+      </div>
+
+      
+      <!-- Real Estate Services -->
+      <div class="col-md-4">
+        <div class="ftco-footer-widget mb-4">
+          <h2 class="ftco-heading-2"><a href="services.html" class="footer-link">Our Services</a></h2>
+          <ul class="list-unstyled">
+            <li><a href="property-for-sales.html" class="py-2 d-block">Property for Sales</a></li>
+            <li><a href="property-to-let.html" class="py-2 d-block">Property to let</a></li>
+           
+            <li><a href="consultancy.html" class="py-2 d-block">Real Estate Consultancy</a></li>
+            <li><a href="management.html" class="py-2 d-block">Property Management</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Contact Details -->
+      <div class="col-md-4">
+        <div class="ftco-footer-widget mb-4">
+          <h2 class="ftco-heading-2"><a href="contact.html" class="footer-link">Contact Us</a></h2>
+          <ul class="list-unstyled">
+            <li><span class="icon icon-map-marker"></span> 
+              <a href="https://g.co/kgs/uotqE36" target="_blank" class="footer-link">
+                State House Road, Nairobi, Kenya
+              </a>
+            </li>
+            <li><a href="tel:+254728855192" class="footer-link"><span class="icon icon-phone"></span> +254 728 855 192 (Nancy Gathoni Macharia)</a></li>
+            <li><a href="mailto:nancyadams11@hotmail.com" class="footer-link"><span class="icon icon-envelope"></span> nancyadams11@hotmail.com</a></li>
+            <li><a href="tel:+254701579901" class="footer-link"><span class="icon icon-phone"></span> +254 701 579 901 (Joe Macharia)</a></li>
+            <li><a href="mailto:Joekmacharia11@gmail.com" class="footer-link"><span class="icon icon-envelope"></span> Joekmacharia11@gmail.com</a></li>
+            <li><a href="tel:+254792249952" class="footer-link"><span class="icon icon-phone"></span> +254 792 249 952 (Nagama Agencies)</a></li>
+            <li><a href="mailto:nagamaagencies@gmail.com" class="footer-link"><span class="icon icon-envelope"></span> nagamaagencies@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Social Media Links (Centered) -->
+    <p>Follow us on:</p>
+    <div class="social-links d-flex justify-content-center gap-3">
+      <a href="https://twitter.com/propertyman_ke" target="_blank">
+        <img src="images/xlogo.png" alt="Twitter" width="24"> Twitter
+      </a>
+      <a href="https://www.instagram.com/propertyman_ke" target="_blank">
+        <img src="images/ig.jpeg" alt="Instagram" width="24"> Instagram
+      </a>
+      <a href="https://www.threads.net/@propertyman_ke" target="_blank">
+        <img src="images/logothreads.png" alt="Threads" width="24"> Threads
+      </a>
+    </div>
+  </div>
+</footer>
+
+        
+</ul>
+<a href="https://wa.me/+254701579901" class="whatsapp-button" target="_blank">
+<img src="images/watsapp.jpeg" alt="WhatsApp">
+</a>
+</div>
+    
+        <!-- Copyright Notice at the End -->
+        <div class="row mt-3">
+          <div class="col-md-12 text-center">
+            <p>&copy; <script>document.write(new Date().getFullYear());</script> <a href="index.html" class="footer-link">Nagama Agency</a>. All Rights Reserved.</p>
+          </div>
+        </div>
+      </div>
+    
+  
+    <!-- loader -->
+    <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+  
+  <!-- Tagline -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/bootstrap-datepicker.js"></script>
+  <script src="js/jquery.timepicker.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+  <script src="js/google-map.js"></script>
+  <script src="js/main.js"></script>
+
+
+    
+  </body>
+</html>

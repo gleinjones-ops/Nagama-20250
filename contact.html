@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Nagama Agency</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Alex+Brush" rel="stylesheet">
+
+    <!-- Bootstrap CSS (Required for Navbar) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    
+<!-- Include Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css">
+    <link rel="stylesheet" href="css/jquery.timepicker.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+	
+        /* Full Background Covering Everything */
+        .full-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 75vh;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            transition: background-image 1s ease-in-out;
+            z-index: -1;
+        }
+        
+        /* Darker Overlay for Better Readability */
+        .full-background::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7); /* Darker background */
+            z-index: -1;
+        }
+        
+        /* Hero Section Content */
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+            padding: 140px 0 60px; /* Adjusted for proper spacing */
+        }
+        
+        .hero-content h1 {
+            font-size: 2.5rem;
+            font-weight: normal;
+            color: white;
+            line-height: 1.2;
+        }
+        
+        .hero-content h1 strong {
+            font-size: 3rem;
+            font-weight: bold;
+            color: red;
+        }
+        
+        .hero-content p {
+            font-size: 1.4rem;
+            color: red;
+            font-style: italic;
+        }
+        
+        /* Adjust Search Bar Position */
+        .search-container {
+            position: absolute;
+            top: 72%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 3;
+            width: 80%;
+        }
+        
+        .search-box {
+            background: white;
+            border-radius: 50px;
+            padding: 20px;
+            width: 100%;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Styling for Dropdown Menu */
+        .dropdown-menu {
+            max-height: 250px;
+            overflow-y: auto; /* Enables scrolling */
+        }
+        
+        /* Improved Styling */
+        .form-select, .form-control {
+            padding: 12px 18px;
+            font-size: 1rem;
+            border: 2px solid red;
+            color: red;
+        }
+        
+        .form-select:focus,
+        .form-control:focus {
+            border-color: darkred;
+            box-shadow: none;
+        }
+        
+        .btn-danger {
+            background-color: red;
+            border: none;
+            font-weight: bold;
+            padding: 12px 25px;
+        }
+        
+        /* Ensure text appears on top */
+        .content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        /* Navbar Styling */
+        .navbar .nav-link {
+            color: red !important;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        
+        
+.navbar .nav-link:hover {
+    color: #78d5ef !important; /* blue hover effect */
+}
+
+        /* Extend the search section with a slight transparent effect */
+        .search-bar {
+            background: rgba(255, 0, 0, 0.9); /* Semi-transparent red */
+            padding: 15px;
+            border-radius: 10px;
+            position: inherit;
+            z-index: 2;
+        }
+        
+        .whatsapp-button {
+                position: fixed;
+                bottom: 20px;
+                right: 20px;
+                z-index: 1000;
+                transition: transform 0.3s ease-in-out;
+            }
+          
+            .whatsapp-button img {
+                width: 50px;
+                height: 50px;
+                color: green;
+            }
+          
+            .whatsapp-button:hover {
+                transform: scale(1.1);
+            }
+                .footer{
+              align-items: center;
+            }
+            /* Adjust search bar positioning above hero section */
+        .container.position-relative {
+            z-index: 10;
+        }
+        
+            
+        </style>
+        </head>
+        <body>
+        
+            <!-- Navigation Bar -->
+            <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+                <img src="images/nalogo2.jpg" 
+                class="img-fluid" 
+                alt="Nagama Logo"
+                style="width: 180px; height: 90px; object-fit: contain;">
+           
+                </div>
+                
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+        
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ml-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about us.html">About Us</a></li>
+        
+                            <!-- Property for Sale Dropdown -->
+                            
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" id="saleDropdown" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                      Properties for Sale
+                    </a>
+                    <div class="dropdown-menu">
+                      <a class="dropdown-item" href="apartment-sale.html">Apartments</a>
+                      <a class="dropdown-item" href="bungalow-sale.html">Bungalows</a>
+                      <a class="dropdown-item" href="commercial-sale.html">Commercial Properties</a>
+                      <a class="dropdown-item" href="studio-apartment.html">studio apartment for sale</a>
+                      <a class="dropdown-item" href="townhouse/villa.html">Townhouse/villa </a>
+                      
+                      
+                      
+                    </div>
+                  </li>
+                  
+        
+                            <!-- Property to Let Dropdown -->
+                            <li class="nav-item dropdown">
+                                <a href="properties to let.html" class="nav-link dropdown-toggle" id="rentDropdown" data-toggle="dropdown">Properties to Let</a>
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" href="studio-rent.html">Studio Apartments for Rent</a>
+                                    <a class="dropdown-item" href="office-space-rent.html">Office Space for Rent</a>
+                      <a class="dropdown-item" href="townhouse/villa.html">Townhouse/Villa</a>
+                      <a class="dropdown-item" href="studio apartment.html">Studio Apartment for Rent</a>
+        
+                                </div>
+                            </li>
+        
+                            <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+        
+                            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+          <!--end nav bar-->
+  
+
+   <!-- Hero Section with Background Slideshow -->
+<div class="hero-wrap js-fullheight">
+  <div class="overlay"></div>
+  <div class="container">
+      <div class="row no-gutters slider-text js-fullheight align-items-center justify-content-center" data-scrollax-parent="true">
+          <div class="col-md-9 ftco-animate text-center" data-scrollax=" properties: { translateY: '70%' }">
+              <p class="breadcrumbs" data-scrollax="properties: { translateY: '30%', opacity: 1.6 }">
+                  <span class="mr-2"><a href="index.html">Home</a></span> <span>Nagama Agency</span>
+              </p>
+              <h1 class="mb-3 bread" data-scrollax="properties: { translateY: '30%', opacity: 1.6 }">Contact Us</h1>
+          </div>
+      </div>
+  </div>
+</div>
+
+<!-- Contact Section -->
+<div class="contact-section py-5 bg-light">
+    <div class="container">
+        <div class="row g-4">
+            <!-- Left Column: Contact Details -->
+            <div class="col-md-6 contact-info">
+                <h2 class="mb-4">Contact Information</h2>
+                <ul class="list-unstyled">
+                    <li class="mb-3">
+                        <i class="bi bi-geo-alt-fill"></i> 
+                        <a href="https://g.co/kgs/uotqE36" target="_blank" class="text-decoration-none text-dark">
+                            State House Road, Nairobi, Kenya
+                        </a>
+                    </li>
+                    <li class="mb-3"><i class="bi bi-telephone-fill"></i> <a href="tel:+254728855192">+254 728 855 192 (Nancy)</a></li>
+                    <li class="mb-3"><i class="bi bi-envelope-fill"></i> <a href="mailto:nancyadams11@hotmail.com">nancyadams11@hotmail.com</a></li>
+
+                    <li class="mb-3"><i class="bi bi-telephone-fill"></i> <a href="tel:+254701579901">+254 701 579 901 (Joe)</a></li>
+                    <li class="mb-3"><i class="bi bi-envelope-fill"></i> <a href="mailto:Joekmacharia11@gmail.com">Joekmacharia11@gmail.com</a></li>
+
+                    <li class="mb-3"><i class="bi bi-telephone-fill"></i> <a href="tel:+254792249952">+254 792 249 952 (Nagama Agencies)</a></li>
+                    <li class="mb-3"><i class="bi bi-envelope-fill"></i> <a href="mailto:nagamaagencies@gmail.com">nagamaagencies@gmail.com</a></li>
+                    
+                  
+                </ul>
+            </div> 
+
+            <!-- Right Column: Contact Form -->
+<div class="col-md-6 order-md-2 contact-form">
+    <h1 class="mb-3 bread" data-scrollax="properties: { translateY: '30%', opacity: 1.6 }">
+        Get in Touch<br>with us!
+    </h1>
+    <form action="submit_form.php" method="POST">
+
+        <div class="form-group">
+            <input type="text" class="form-control" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+            <input type="tel" class="form-control" name="phone" placeholder="Phone Number" required>
+        </div>
+        <div class="form-group">
+            <input type="email" class="form-control" name="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+            <textarea class="form-control" name="message" rows="4" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+    </form>
+    
+</div>
+
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Include Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+        
+                
+
+        
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/+254701579901" class="whatsapp-button" target="_blank">
+      <img src="images/watsapp.jpeg" alt="WhatsApp">
+  </a>
+</div>
+
+<!-- Footer with Social Media Links -->
+<footer class="footer">
+  <div class="container text-center">
+      <p>Follow us on:</p>
+      <div class="social-links">
+          <a href="https://twitter.com/propertyman_ke" target="_blank"><img src="images/xlogo.png" alt="Twitter" width="24"> Twitter</a>
+          <a href="https://www.instagram.com/propertyman_ke" target="_blank"><img src="images/ig.jpeg" alt="Instagram" width="24"> Instagram</a>
+          <a href="https://www.threads.net/@propertyman_ke" target="_blank"><img src="images/logothreads.png" alt="Threads" width="24"> Threads</a>
+      </div>
+  </div>
+</footer>
+
+<!-- CSS for Styling & Background -->
+
+ 
+<!-- JavaScript for Background Change -->
+<script>
+  const images = ["images/img176.jpg",
+			"images/img178.jpg",
+			"images/img183.jpg",
+			"images/img179.jpg",
+			"images/img182.jpg",];
+  let currentIndex = 0;
+
+  function changeBackground() {
+      document.querySelector('.hero-wrap').style.backgroundImage = `url('${images[currentIndex]}')`;
+      currentIndex = (currentIndex + 1) % images.length;
+  }
+
+  setInterval(changeBackground, 5000);
+  changeBackground();
+</script>
+
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/bootstrap-datepicker.js"></script>
+  <script src="js/jquery.timepicker.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+  <script src="js/google-map.js"></script>
+  <script src="js/main.js"></script>
+    
+  </body>
+</html>

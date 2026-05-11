@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Nagama Agency</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap CSS (Required for Navbar) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+ <!-- Google Fonts -->
+ <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css?family=Alex+Brush" rel="stylesheet">
+ 
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css">
+    <link rel="stylesheet" href="css/jquery.timepicker.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+       
+
+        .property-card {
+            transition: transform 0.3s ease-in-out;
+            margin-bottom: 20px;
+        }
+
+        .property-card:hover {
+            transform: scale(1.03);
+        }
+
+        .carousel-inner img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .whatsapp-button img {
+            width: 50px;
+            height: 50px;
+        }
+
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        .footer {
+            background: rgb(241, 96, 96);
+            color: white;
+            padding: 20px 0;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 0 10px;
+            color: white;
+            text-decoration: none;
+            align-items: center;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .header {
+            background-color: #d32f2f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .property-card {
+            transition: transform 0.3s ease-in-out;
+        }
+        .property-card:hover {
+            transform: scale(1.03);
+        }
+        .whatsapp-button {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 1000;
+        transition: transform 0.3s ease-in-out;
+    }
+  
+    .whatsapp-button img {
+        width: 50px;
+        height: 50px;
+        color: green;
+    }
+  
+    .whatsapp-button:hover {
+        transform: scale(1.1);
+    }
+  
+    /* Footer */
+    .footer {
+        background: rgb(241, 96, 96);
+        color: white;
+        padding: 20px 0;
+        margin-top: 20px;
+    }
+  
+    .footer .social-links a {
+        display: inline-block;
+        margin: 0 10px;
+        color: white;
+        text-decoration: none;
+        align-items: center;
+    }
+  
+    .footer .social-links img {
+        vertical-align: middle;
+        margin-right: 5px;
+    }
+    /* Navbar Styling */
+.navbar .nav-link {
+    color: red !important;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.navbar .nav-link:hover {
+    color: #78d5ef !important; /* blue hover effect */
+}
+
+
+
+    .gallery img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 5px;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .gallery img:hover {
+        transform: scale(1.05);
+    }
+
+   
+            
+           
+            /* Ensure the Zoom Overlay Covers the Entire Screen */
+            .zoom-overlay {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.8);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                z-index: 1050;
+                opacity: 0;
+                visibility: hidden;
+                transition: opacity 0.3s ease, visibility 0.3s ease;
+            }
+            
+            /* Show Zoom Overlay When Active */
+            .zoom-overlay.active {
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            /* Zoomed Image Styling */
+            #zoomedImage {
+                max-width: 90%;
+                max-height: 90%;
+                border-radius: 10px;
+                transition: transform 0.3s ease;
+            }
+            
+            /* Responsive Image Scaling */
+            @media (max-width: 768px) {
+                #zoomedImage {
+                    max-width: 95%;
+                    max-height: 80%;
+                }
+            }
+            
+
+    </style>
+</head>
+<body>
+     <!-- Navigation Bar -->
+	
+     <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <img src="images/nalogo2.jpg" 
+        class="img-fluid" 
+        alt="Nagama Logo"
+        style="width: 180px; height: 90px; object-fit: contain;">
+   
+        </div>
+        
+			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<div class="collapse navbar-collapse" id="navbarNav">
+				<ul class="navbar-nav ml-auto">
+					<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+					<li class="nav-item"><a class="nav-link" href="about us.html">About Us</a></li>
+
+					<!-- Property for Sale Dropdown -->
+					
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" 
+                           id="saleDropdown" data-toggle="dropdown" aria-haspopup="true" 
+                           aria-expanded="false">
+                           Properties for Sale
+                           <a href="properties-to-let.html">View Properties to Let</a>
+
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="saleDropdown">
+                            <a class="dropdown-item font-weight-bold" href="properties-for-sale.html">View All Properties for Sale</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="apartment-sale.html">Apartments for Sale</a>
+                            <a class="dropdown-item" href="land-sale.html">Land for Sale</a>
+                            <a class="dropdown-item" href="townhouse-villa-sale.html">Townhouse/Villa for Sale</a>
+                            <a class="dropdown-item" href="commercial-space-sale.html">Commercial Space for Sale</a>
+                        </div>
+                    </li>
+                    
+                    </li>
+                    
+                    
+		  </li>
+		  
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link dropdown-toggle" 
+               id="rentDropdown" data-toggle="dropdown" aria-haspopup="true" 
+               aria-expanded="false">
+               Properties to Let
+            </a>
+            <div class="dropdown-menu" aria-labelledby="rentDropdown">
+                <a class="dropdown-item font-weight-bold" href="properties-to-let.html">View All Properties to Let</a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item" href="studio-rent.html">Studio Apartments for Rent</a>
+                <a class="dropdown-item" href="office-space-rent.html">Office Space for Rent</a>
+                <a class="dropdown-item" href="townhouse/villa.html">Townhouse/Villa</a>
+                <a class="dropdown-item" href="studio-apartment.html">Studio Apartment for Rent</a>
+            </div>
+        </li>
+        
+		
+
+					<li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+
+					<li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+					<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+    <!-- end nav bar -->
+    
+    <div class="hero-wrap js-fullheight" style="background-image: url('images/img183.jpg');">
+        <div class="overlay"></div>
+        <div class="container">
+            <div class="row no-gutters slider-text js-fullheight align-items-center justify-content-center" data-scrollax-parent="true">
+                <div class="col-md-9 ftco-animate text-center" data-scrollax="properties: { translateY: '70%' }">
+                    <p class="breadcrumbs" data-scrollax="properties: { translateY: '30%', opacity: 1.6 }">
+                        <span class="mr-2"><a href="index.html">Home</a></span> 
+                        <span class="active"><a href="index.html">Nagama</a></span>
+                    </p>
+                    <h1 class="mb-3 bread" data-scrollax="properties: { translateY: '30%', opacity: 1.6 }">Properties for Sale</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Search Bar -->
+<div class="container position-relative mt-n5">
+    <div class="p-3 bg-white shadow-lg rounded-pill">
+        <form id="search-form">
+            <div class="row row-cols-lg-auto g-2 justify-content-center align-items-center">
+                
+                <!-- Looking For -->
+                <div class="col">
+                    <select class="form-select" id="type">
+                        <option value="">Looking For?</option>
+                        <option value="studio">Studio Apartment</option>
+                        <option value="bungalow">Bungalow</option>
+                        <option value="villa">Villa</option>
+                        <option value="duplex">Duplex</option>
+                        <option value="townhouse">Townhouse</option>
+                        <option value="furnished">Furnished Apartment</option>
+                        <option value="shop">Shop Space</option>
+                        <option value="mansion">Mansion</option>
+                    </select>
+                </div>
+
+                <!-- Bedrooms -->
+                <div class="col">
+                    <select class="form-select" id="bedrooms">
+                        <option value="">Bedrooms</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+
+                <!-- Location -->
+                <div class="col">
+                    <select class="form-select" id="location">
+                        <option value="">Location</option>
+                        <option value="westlands">Westlands</option>
+                        <option value="karen">Karen</option>
+                        <option value="kileleshwa">Kileleshwa</option>
+                        <option value="kilimani">Kilimani</option>
+                        <option value="lavington">Lavington</option>
+                    </select>
+                </div>
+
+                <!-- Rent/Sale -->
+                <div class="col">
+                    <select class="form-select" id="status">
+                        <option value="">For Rent/For Sale</option>
+                        <option value="rent">For Rent</option>
+                        <option value="sale">For Sale</option>
+                    </select>
+                </div>
+
+                <!-- Budget -->
+                <div class="col">
+                    <input type="text" id="budget" class="form-control" placeholder="Budget">
+                </div>
+
+                <!-- Search Button -->
+                <div class="col-auto">
+                    <button type="submit" class="btn btn-warning px-4 text-dark fw-bold">Search</button>
+                </div>
+
+            </div>
+        </form>
+    </div>
+</div>
+
+    
+    
+  
+
+    
+      <section class="ftco-section testimony-section bg-white text-danger">
+        <div class="container">
+            <div class="row justify-content-start mb-5 pb-3">
+                <div class="col-md-7 heading-section">
+                    <span class="subheading">Nagama Agency</span>
+                    <h2 class="mb-4"><strong>Available</strong> Properties for sale</h2>
+                </div>
+            </div>
+    
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-3">
+                    <!-- Property 1 -->
+                    <div class="col">
+                        <div class="card property-card">
+                            <div id="propertyCarousel1" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="images/2bwestie6.jpg" class="d-block w-100 zoomable" alt="Main House">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="images/2bwestie5.jpg" class="d-block w-100 zoomable" alt="Kitchen">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="images/2bwestie11.jpg" class="d-block w-100 zoomable" alt="Kitchen">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="images/2bwestie10.jpg" class="d-block w-100 zoomable" alt="Kitchen">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="images/2bwestie9.jpg" class="d-block w-100 zoomable" alt="Kitchen">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="images/2bwestie7.jpg" class="d-block w-100 zoomable" alt="Kitchen">
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#propertyCarousel1" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#propertyCarousel1" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                            <div class="card-body text-center">
+                                <h5 class="card-title text-danger">🏡 2-Bedroom Apartment</h5>
+                                <p class="card-text"><strong>💰 Price:</strong> KES 14.5M</p>
+                                <p><strong>📍 Location:</strong> Westlands, Nairobi</p>
+                            
+                              
+                                <!-- More Details (Collapsible Section) -->
+                                <button class="btn btn-danger w-100 mt-2 text-white" data-bs-toggle="collapse" data-bs-target="#details5">
+                                    ℹ️ More Details
+                                </button>
+                            
+                                <div id="details5" class="collapse mt-2 text-start p-2" style="background-color: white; border: 1px solid red; border-radius: 5px;">
+                                    <p><strong>🏠 Features:</strong> Spacious living area, modern kitchen, large balcony</p>
+                                    <p><strong>🌿 Ambience:</strong> Secure and serene environment</p>
+                                    <p><strong>🏋️‍♂️ Amenities:</strong> Gym, swimming pool, parking, high-speed internet</p>
+                                    <p><strong>🚗 Proximity:</strong> Close to shopping malls, restaurants, and business hubs</p>
+                                </div>
+                            
+                                <!-- WhatsApp Inquiry -->
+                                <a href="https://wa.me/254701579901?text=Hello, I'm interested in the 2-bedroom apartment in Westlands, Nairobi." 
+                                   target="_blank" class="btn btn-success w-100 mt-2">
+                                    📞 Inquire on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                            
+            
+                    <!-- Property 2 -->
+                    <div class="col">
+                        <div class="card property-card">
+                            <div id="propertyCarousel2" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="images/img176.jpg" class="d-block w-100 zoomable" alt="Main House">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="images/img182.jpg" class="d-block w-100 zoomable" alt="Kitchen">
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#propertyCarousel2" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#propertyCarousel2" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                            <div class="card-body text-center">
+                                <h5 class="card-title text-danger">🏡 3-Bedroom Apartment</h5>
+                                <p class="card-text"><strong>💰 Price:</strong> KES 14.5M</p>
+                                <p><strong>📍 Location:</strong> Karen, Nairobi</p>
+                            
+                                
+                                <!-- More Details (Collapsible Section) -->
+                                <button class="btn btn-danger w-100 mt-2 text-white" data-bs-toggle="collapse" data-bs-target="#details6">
+                                    ℹ️ More Details
+                                </button>
+                            
+                                <div id="details6" class="collapse mt-2 text-start p-2" style="background-color: white; border: 1px solid red; border-radius: 5px;">
+                                    <p><strong>🏠 Features:</strong> Spacious living area, modern kitchen, large windows</p>
+                                    <p><strong>🌿 Ambience:</strong> Quiet, secure, and serene environment</p>
+                                    <p><strong>🏋️‍♂️ Amenities:</strong> Gym, swimming pool, ample parking, high-speed internet</p>
+                                    <p><strong>🚗 Proximity:</strong> Close to Karen shopping malls, restaurants, and business hubs</p>
+                                </div>
+                            
+                                <!-- WhatsApp Inquiry -->
+                                <a href="https://wa.me/254701579901?text=Hello, I'm interested in the 3-bedroom apartment in Karen, Nairobi." 
+                                   target="_blank" class="btn btn-success w-100 mt-2">
+                                    📞 Inquire on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                            
+            
+                    <!-- Add More Properties Here -->
+                     
+                    <!-- Property 2 -->
+                    <div class="col">
+                        <div class="card property-card">
+                            <div id="propertyCarousel2" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="images/img176.jpg" class="d-block w-100 zoomable" alt="Main House">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="images/img182.jpg" class="d-block w-100 zoomable" alt="Kitchen">
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#propertyCarousel2" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#propertyCarousel2" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                            <div class="card-body text-center">
+                                <h5 class="card-title text-danger">🏡 3-Bedroom Apartment</h5>
+                                <p class="card-text"><strong>💰 Price:</strong> KES 14.5M</p>
+                                <p><strong>📍 Location:</strong> Karen, Nairobi</p>
+                            
+                               
+                                <!-- More Details (Collapsible Section) -->
+                                <button class="btn btn-danger w-100 mt-2 text-white" data-bs-toggle="collapse" data-bs-target="#details7">
+                                    ℹ️ More Details
+                                </button>
+                            
+                                <div id="details7" class="collapse mt-2 text-start p-2" style="background-color: white; border: 1px solid red; border-radius: 5px;">
+                                    <p><strong>🏠 Features:</strong> Spacious living area, modern kitchen, large windows</p>
+                                    <p><strong>🌿 Ambience:</strong> Quiet, secure, and serene environment</p>
+                                    <p><strong>🏋️‍♂️ Amenities:</strong> Gym, swimming pool, ample parking, high-speed internet</p>
+                                    <p><strong>🚗 Proximity:</strong> Close to Karen shopping malls, restaurants, and business hubs</p>
+                                </div>
+                            
+                                <!-- WhatsApp Inquiry -->
+                                <a href="https://wa.me/254701579901?text=Hello, I'm interested in the 3-bedroom apartment in Karen, Nairobi." 
+                                   target="_blank" class="btn btn-success w-100 mt-2">
+                                    📞 Inquire on WhatsApp
+                                </a>
+                            </div>
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <!-- Zoom Overlay -->
+            <div class="zoom-overlay" id="zoomOverlay">
+                <img src="" alt="Zoomed Image" id="zoomedImage">
+            </div>
+            
+        
+            
+            
+                    
+
+  
+  
+
+    
+
+
+	<!-- Footer Section --> 
+<footer class="ftco-footer footer-section bg-danger text-white py-4">
+    <div class="container text-center">
+        <div class="row justify-content-center mb-3">
+
+            <!-- About Nagama Agency -->
+            <div class="col-md-4">
+                <div class="ftco-footer-widget mb-3">
+                    <h2 class="ftco-heading-2"><a href="about.html" class="footer-link text-white font-weight-bold">About Us</a></h2>
+                    <p>At <a href="index.html" class="footer-link text-white">Nagama Agency</a>, we specialize in luxury residential real estate, offering exclusive properties and expert market insights. With 11 years of experience, we are your trusted partners in finding the perfect home or investment.</p>
+                </div>
+            </div>
+
+            <!-- Real Estate Services -->
+          
+      <div class="col-md-4">
+        <div class="ftco-footer-widget mb-4">
+          <h2 class="ftco-heading-2"><a href="services.html" class="footer-link">Our Services</a></h2>
+          <ul class="list-unstyled">
+            <li><a href="property-for-sales.html" class="py-2 d-block">Property for Sales</a></li>
+            <li><a href="property-to-let.html" class="py-2 d-block">Property to let</a></li>
+           
+            <li><a href="consultancy.html" class="py-2 d-block">Real Estate Consultancy</a></li>
+            <li><a href="management.html" class="py-2 d-block">Property Management</a></li>
+          </ul>
+        </div>
+      </div>
+
+            <!-- Contact Details -->
+            <div class="col-md-4">
+                <div class="ftco-footer-widget mb-3">
+                    <h2 class="ftco-heading-2"><a href="contact.html" class="footer-link text-white font-weight-bold">Contact Us</a></h2>
+                    <ul class="list-unstyled">
+                        <li><span class="icon icon-map-marker"></span> 
+                            <a href="https://g.co/kgs/uotqE36" target="_blank" class="footer-link text-white">
+                                State House Road, Nairobi, Kenya
+                            </a>
+                        </li>
+                        <li><a href="tel:+254728855192" class="footer-link text-white"><span class="icon icon-phone"></span> +254 728 855 192 (Nancy Gathoni Macharia)</a></li>
+                        <li><a href="mailto:nancyadams11@hotmail.com" class="footer-link text-white"><span class="icon icon-envelope"></span> nancyadams11@hotmail.com</a></li>
+                        <li><a href="tel:+254701579901" class="footer-link text-white"><span class="icon icon-phone"></span> +254 701 579 901 (Joe Macharia)</a></li>
+                        <li><a href="mailto:Joekmacharia11@gmail.com" class="footer-link text-white"><span class="icon icon-envelope"></span> Joekmacharia11@gmail.com</a></li>
+                        <li><a href="tel:+254792249952" class="footer-link text-white"><span class="icon icon-phone"></span> +254 792 249 952 (Nagama Agencies)</a></li>
+                        <li><a href="mailto:nagamaagencies@gmail.com" class="footer-link text-white"><span class="icon icon-envelope"></span> nagamaagencies@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social Media Links (Centered) -->
+        <p class="font-weight-bold">Follow us on:</p>
+        <div class="social-links d-flex justify-content-center gap-3">
+            <a href="https://twitter.com/propertyman_ke" target="_blank" class="text-white font-weight-bold">
+                <img src="images/xlogo.png" alt="Twitter" width="24"> Twitter
+            </a>
+            <a href="https://www.instagram.com/propertyman_ke" target="_blank" class="text-white font-weight-bold">
+                <img src="images/ig.jpeg" alt="Instagram" width="24"> Instagram
+            </a>
+            <a href="https://www.threads.net/@propertyman_ke" target="_blank" class="text-white font-weight-bold">
+                <img src="images/logothreads.png" alt="Threads" width="24"> Threads
+            </a>
+        </div>
+    </div>
+</footer>
+
+
+<a href="https://wa.me/+254701579901" class="whatsapp-button" target="_blank">
+	<img src="images/watsapp.jpeg" alt="WhatsApp">
+</a>
+</div>
+
+	
+			<!-- Copyright Notice at the End -->
+			<div class="row mt-3">
+				<div class="col-md-12 text-center">
+					<p>&copy; <script>document.write(new Date().getFullYear());</script> <a href="index.html" class="footer-link">Nagama Agency</a>. All Rights Reserved.</p>
+				</div>
+			</div>
+		</div>
+  
+
+ <!-- WhatsApp Floating Button -->
+ <a href="https://wa.me/+254701579901" class="whatsapp-button" target="_blank">
+    <img src="images/watsapp.jpeg" alt="WhatsApp">
+</a>
+ <!-- JavaScript for Zoom -->
+ <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const zoomOverlay = document.getElementById("zoomOverlay");
+        const zoomedImage = document.getElementById("zoomedImage");
+    
+        document.querySelectorAll(".zoomable").forEach(img => {
+            img.addEventListener("click", function() {
+                zoomedImage.src = this.src;
+                zoomOverlay.classList.add("active");
+            });
+        });
+    
+        zoomOverlay.addEventListener("click", function() {
+            zoomOverlay.classList.remove("active");
+        });
+    });
+    </script>
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+  
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/bootstrap-datepicker.js"></script>
+  <script src="js/jquery.timepicker.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+  <script src="js/google-map.js"></script>
+  <script src="js/main.js"></script>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    
+  </body>
+</html>
